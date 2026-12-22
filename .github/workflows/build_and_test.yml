@@ -25,7 +25,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install pipenv twine build
-          pipenv install --dev --python python
+          pipenv install --dev --python "$(which python)"
 
       - name: Run Lint 🧹
         run: |
